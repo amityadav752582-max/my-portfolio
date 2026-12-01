@@ -1,0 +1,201 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Traveling Website</title>
+
+    <style>
+        /* GENERAL STYLE */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f0f8ff;
+            color: #333;
+        }
+
+        /* HEADER */
+        header {
+            background-color: #0077b6;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 35px;
+        }
+
+        /* MAIN */
+        main {
+            text-align: center;
+            padding: 25px;
+        }
+
+        main p {
+            font-size: 18px;
+        }
+
+        /* SECTION */
+        section {
+            background-color: white;
+            margin: 20px;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        section h2 {
+            color: #0077b6;
+        }
+
+        /* ARTICLE */
+        article {
+            background-color: #caf0f8;
+            margin: 20px;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        article h2 {
+            color: #023e8a;
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: #023e8a;
+            color: white;
+            padding: 30px;
+            margin-top: 20px;
+        }
+
+        footer h2 {
+            text-align: center;
+        }
+
+        /* FORM */
+        input, select {
+            padding: 10px;
+            margin: 8px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        input[type="submit"] {
+            background-color: #00b4d8;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            cursor: pointer;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #0077b6;
+        }
+
+        /* LINKS */
+        a {
+            color: white;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 25px;
+            }
+
+            section, article {
+                margin: 10px;
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Traveling Website</h1>
+    </header>
+
+    <main>
+        <p>Welcome to our traveling website!</p>
+        <p>Explore beautiful destinations and plan your next adventure.</p>
+    </main>
+
+    <section>
+        <h2>Destinations</h2>
+        <p>Check out our amazing travel destinations!</p>
+        <p>We offer a variety of travel packages to suit your needs.</p>
+    </section>
+
+    <article>
+        <h2>Travel Tips</h2>
+        <p>Get the best travel tips and advice from our experts.</p>
+        <p>Learn how to make the most of your travel experience.</p>
+        <p>Book your next adventure with us!</p>
+    </article>
+
+    <footer>
+
+        <h2>Contact Us</h2>
+
+        <form>
+
+            <p>
+                Gender:
+                <input type="radio" id="male" name="gender" value="male">
+                <label for="male">Male</label>
+
+                <input type="radio" id="female" name="gender" value="female">
+                <label for="female">Female</label>
+            </p>
+
+            <p>
+                Date of Birth:
+                <input type="date" id="dob" name="dob">
+            </p>
+
+            <p>
+                Age:
+                <input type="number" name="age" min="0" max="120">
+            </p>
+
+            <p>
+                <label for="day">Select Day:</label>
+
+                <select name="day" id="day">
+                    <option value="">Select Day</option>
+                    <option value="monday">Monday</option>
+                    <option value="tuesday">Tuesday</option>
+                    <option value="wednesday">Wednesday</option>
+                    <option value="thursday">Thursday</option>
+                    <option value="friday">Friday</option>
+                    <option value="saturday">Saturday</option>
+                    <option value="sunday">Sunday</option>
+                </select>
+            </p>
+
+            <p>
+                <input type="checkbox" id="subscribe" name="subscribe">
+                <label for="subscribe">Subscribe to our newsletter</label>
+            </p>
+
+            <input type="submit" value="Submit">
+
+        </form>
+
+        <hr>
+
+        <p>Phone: +1 (123) 456-7890</p>
+        <p>Email: info@travelingwebsite.com</p>
+        <p>Address: 123 Main Street, City, Country</p>
+
+        <p>&copy; 2026 Traveling Website. All rights reserved.</p>
+
+    </footer>
+
+</body>
+</html>
+```
