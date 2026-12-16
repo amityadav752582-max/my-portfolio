@@ -99,7 +99,11 @@ button:hover {
 
     background:
     linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+<<<<<<< HEAD
    url('image/hotel2.jpg');
+=======
+    url('images/image.jpg');
+>>>>>>> d415f5ca659b4bdc91914603e704a80402b59c5b
 
     background-size: cover;
     background-position: center;
